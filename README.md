@@ -1,5 +1,6 @@
 # Hexagon-Block-Puzzle-Unity-
-My first commercial game, which will be released soon
+My first commercial game, which will be released soon.
+Im working on it in my spare time.
 
 **tech**: Unity, DoTween, Zenject, UGUI
 
